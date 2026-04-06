@@ -2,7 +2,7 @@ services:
   - type: web
     name: rl-binance-system-web
     env: python
-    plan: free
+    plan: starter
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:app
     healthCheckPath: /health
@@ -17,10 +17,10 @@ services:
   - type: cron
     name: rl-binance-system-cron
     env: python
-    plan: free
+    plan: starter
     buildCommand: pip install -r requirements.txt
     startCommand: python run_pipeline.py
-    schedule: "5 * * * *"
+    schedule: "*/5 * * * *"
     envVars:
       - key: PYTHON_VERSION
         value: 3.11.9
