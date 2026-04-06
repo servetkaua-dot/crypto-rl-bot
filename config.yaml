@@ -1,0 +1,43 @@
+exchange:
+  name: binance
+  market_type: future
+  default_type: future
+  symbol: BTC/USDT
+  timeframe: 1h
+  limit: 1500
+  api_key_env: BINANCE_API_KEY
+  api_secret_env: BINANCE_API_SECRET
+  testnet: true
+  recv_window: 10000
+
+trading:
+  symbol: BTC/USDT
+  leverage: 2
+  margin_mode: isolated
+  max_open_positions: 1
+  allow_short: true
+  order_type: market
+
+risk:
+  paper_mode: true
+  risk_per_trade: 0.01
+  max_position_fraction: 0.20
+  max_notional_usdt: 500
+  stop_loss_pct: 0.015
+  take_profit_pct: 0.03
+  daily_loss_limit_pct: 0.03
+  max_drawdown_pct: 0.10
+  min_confidence: 0.55
+  cooldown_minutes: 30
+  slippage_rate: 0.0005
+
+training:
+  total_timesteps: 50000
+  train_split: 0.7
+  seed: 42
+  models_dir: models
+
+logging:
+  trades_csv: logs/trades.csv
+  state_json: logs/state.json
+  decisions_log: logs/decisions.log

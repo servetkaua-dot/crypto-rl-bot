@@ -1,0 +1,11 @@
+ccxt
+pandas
+numpy
+ta
+gymnasium
+stable-baselines3
+torch
+pyyaml
+joblib
+flask
+gunicorn

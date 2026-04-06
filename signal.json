@@ -1,0 +1,8 @@
+{
+  "symbol": "BTC/USDT",
+  "selected_agent": "TREND_AGENT",
+  "target_position_fraction": 0.1,
+  "direction": "LONG",
+  "confidence": 0.62,
+  "timestamp": "2026-04-04T00:00:00Z"
+}
